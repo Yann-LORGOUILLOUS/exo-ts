@@ -1,25 +1,21 @@
 class Departement {
-    code: string
-    nom: string
-
-    constructor(code: string, nom: string) {
-        this.code = code
-        this.nom = nom
-    }
+    code!: string
+    nom!: string
 }
 
 class Ville {
-    nom: string
-    population: number
-    departement: Departement
-
-    constructor(nom: string, population: number, departement: Departement) {
-        this.nom = nom
-        this.population = population
-        this.departement = departement
-    }
+    nom!: string
+    population!: number
+    departement!: Departement
 }
 
-let departement1 = new Departement('34', 'Hérault')
-let ville1 = new Ville('Montpellier', 310000, departement1)
+let departement1 = new Departement()
+departement1.code = '34'
+departement1.nom = 'Hérault'
+
+let ville1 = new Ville()
+ville1.nom = 'Montpellier'
+ville1.population = 310000
+ville1.departement = departement1
+
 console.log(ville1)
