@@ -1,0 +1,9 @@
+# Supports de cours
+TypeScript/
+
+# Dépendances et build
+node_modules/
+dist/
+
+# macOS
+.DS_Store
